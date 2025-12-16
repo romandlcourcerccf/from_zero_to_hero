@@ -1,0 +1,3 @@
+ uv venv from-zero-to-hero
+ source ./from-zero-to-hero/bin/activate
+ uv pip install -r ./requirements.txt 
